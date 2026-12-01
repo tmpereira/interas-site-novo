@@ -42,8 +42,11 @@ jobs:
           node-version: 24
           cache: npm
 
+      # npm install em vez de npm ci: o package-lock.json gerado no Mac não traz algumas
+      # dependências opcionais de outras plataformas (@emnapi/*), e o npm ci no Linux recusa
+      # o lock por isso. O lock alterado aqui não entra no pull request (ver add-paths).
       - name: Instalar dependências do site (para validar o conteúdo)
-        run: npm ci
+        run: npm install --no-audit --no-fund
 
       - uses: actions/setup-python@v5
         with:
