@@ -1,13 +1,14 @@
 # Atualização semanal do site a partir do Lattes (web_scraping/get_lattes_data_v2.py).
 #
 # Baixa os currículos do site novo do Lattes (3 min de pausa entre cada um, para o CNPq
-# não bloquear: ~1h40 para os 30 pesquisadores), atualiza content/ e abre um pull request
-# com as mudanças e o relatório, para revisão antes de entrar na main (CLAUDE.md, seção 11).
+# não bloquear: ~1h40 para os 30 pesquisadores), atualiza content/ e faz commit e push
+# direto na main, com o relatório em web_scraping/relatorio-lattes-<data>.md (pedido do
+# usuário em 2026-12-01; antes abria um pull request para revisão).
 # Também atualiza a data do cartão "Atualizado em" de /publicacoes/ (site.json).
 #
 # Rodar à mão: aba Actions > "Atualização pelo Lattes" > Run workflow.
-# Requer, em Settings > Actions > General > Workflow permissions:
-#   "Allow GitHub Actions to create and approve pull requests".
+# Requer, em Settings > Actions > General > Workflow permissions: "Read and write permissions"
+# (ou a permissão contents: write abaixo) e que a main não tenha proteção que bloqueie push.
 # Segredo opcional: OPENALEX_API_KEY (Settings > Secrets and variables > Actions).
 
 name: Atualização pelo Lattes
@@ -24,7 +25,6 @@ on:
 
 permissions:
   contents: write
-  pull-requests: write
 
 concurrency:
   group: lattes
@@ -44,7 +44,7 @@ jobs:
 
       # npm install em vez de npm ci: o package-lock.json gerado no Mac não traz algumas
       # dependências opcionais de outras plataformas (@emnapi/*), e o npm ci no Linux recusa
-      # o lock por isso. O lock alterado aqui não entra no pull request (ver add-paths).
+      # o lock por isso. O lock alterado aqui não entra no commit.
       - name: Instalar dependências do site (para validar o conteúdo)
         run: npm install --no-audit --no-fund
 
@@ -63,23 +63,24 @@ jobs:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: python web_scraping/get_lattes_data_v2.py --pausa "${{ github.event.inputs.pausa || '180' }}"
 
-      - name: Data do relatório
-        id: data
-        run: echo "hoje=$(date -u +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
-
-      - name: Abrir pull request com as mudanças
-        uses: peter-evans/create-pull-request@v7
-        with:
-          branch: lattes/atualizacao
-          delete-branch: true
-          add-paths: |
-            content/
-            public/fotos/pessoas/
-            web_scraping/relatorio-lattes-*.md
-          commit-message: "Atualização pelo Lattes (${{ steps.data.outputs.hoje }})"
-          title: "Atualização pelo Lattes (${{ steps.data.outputs.hoje }})"
-          body-path: web_scraping/relatorio-lattes-${{ steps.data.outputs.hoje }}.md
-          labels: lattes
+      # O script já roda `npm run validar` e para com erro se o conteúdo estiver inválido;
+      # nesse caso este passo nem chega a rodar e nada vai para a main.
+      - name: Commit e push direto na main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/ public/fotos/pessoas/ web_scraping/relatorio-lattes-*.md
+          if git diff --cached --quiet; then
+            echo "Nenhuma mudança vinda do Lattes."
+            exit 0
+          fi
+          git commit -m "Atualização pelo Lattes ($(date -u +%Y-%m-%d))"
+          # A execução leva ~1h40; se alguém mandou commits para a main nesse meio tempo,
+          # reaplica a atualização por cima deles antes de enviar. O package-lock.json
+          # alterado pelo npm install não entra no commit; é descartado aqui.
+          git checkout -- package-lock.json 2>/dev/null || true
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
 
       # Em caso de erro, guarda as respostas baixadas do Lattes para investigar.
       - name: Guardar o cache dos currículos
