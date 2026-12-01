@@ -14,6 +14,11 @@ export function formatarData(data: string, idioma: Idioma): string {
   return new Intl.DateTimeFormat(LOCALE[idioma], { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }).format(paraData(data));
 }
 
+/** "2026-11-16" → "16/11/2026" / "11/16/2026" */
+export function formatarDataNumerica(data: string, idioma: Idioma): string {
+  return new Intl.DateTimeFormat(LOCALE[idioma], { day: "2-digit", month: "2-digit", year: "numeric", timeZone: "UTC" }).format(paraData(data));
+}
+
 /** "2024-05-01" → "1 de maio de 2024" / "May 1, 2024" */
 export function formatarDataLonga(data: string, idioma: Idioma): string {
   return new Intl.DateTimeFormat(LOCALE[idioma], { dateStyle: "long", timeZone: "UTC" }).format(paraData(data));

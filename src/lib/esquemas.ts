@@ -505,6 +505,9 @@ export const arquivoSite = z.looseObject({
     redes: z.array(z.looseObject({ icone: texto, rotulo: texto, url })),
   }),
   google_analytics: z.string().regex(/^G-[A-Z0-9]+$/, "deve ser um ID do Google Analytics (G-XXXXXXX)").nullable(),
+  /** Data da última atualização a partir do Lattes (gravada por web_scraping/get_lattes_data_v2.py);
+   * aparece no cartão "Atualizado em" de /publicacoes/. Sem ela, o cartão não aparece. */
+  atualizacao_lattes: data.nullable().optional(),
   /** Títulos das seções da página da equipe, na ordem de exibição. */
   categorias_pessoas: z.array(z.looseObject({ chave: categoriaPessoa, titulo: texto, titulo_en: en("titulo") })),
   /** Temas usados no filtro de grupos. */

@@ -145,6 +145,7 @@ const pt = {
     artigos: "Artigos",
     patentesSoftwares: "Patentes e softwares",
     pessoasEquipe: "Pessoas na equipe",
+    atualizadoEm: "Atualizado em",
     tipos: {
       artigo: "Artigo",
       livro: "Livro",
@@ -412,6 +413,7 @@ const en: Rotulos = {
     artigos: "Articles",
     patentesSoftwares: "Patents and software",
     pessoasEquipe: "Team members",
+    atualizadoEm: "Updated on",
     tipos: {
       artigo: "Article",
       livro: "Book",

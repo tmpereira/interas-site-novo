@@ -76,7 +76,9 @@
 // --- Números da produção (topo de /publicacoes/) ----------------------------
 .numeros-producao {
   @include grade-celulas;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  // Colunas automáticas: 3 ou 4 cartões (o de "Atualizado em" só aparece com a data);
+  // no celular, quebram em duas linhas.
+  grid-template-columns: repeat(auto-fit, minmax($largura-minima-numero-producao, 1fr));
   max-width: $largura-numeros-producao;
   margin-top: $espaco-8;
 
@@ -101,6 +103,15 @@
 
       @media (min-width: $bp-md) {
         font-size: $tamanho-4xl;
+      }
+    }
+
+    // A data é um texto mais longo que os números: fonte menor.
+    &--data dd {
+      font-size: $tamanho-xl;
+
+      @media (min-width: $bp-md) {
+        font-size: $tamanho-2xl;
       }
     }
   }

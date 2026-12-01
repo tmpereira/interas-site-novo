@@ -4,7 +4,7 @@ import FiltroPublicacoes, { type ItemPublicacao } from "@/components/FiltroPubli
 import ListaPatentes from "@/components/ListaPatentes";
 import { conteudoNoIdioma } from "@/lib/conteudo";
 import { paginaPorSlug, paisesEstrangeiros } from "@/lib/consultas";
-import { formatarData } from "@/lib/formatadores";
+import { formatarData, formatarDataNumerica } from "@/lib/formatadores";
 import { markdownEmLinha, markdownParaHtml } from "@/lib/markdown";
 import { metadadosPagina } from "@/lib/metadados";
 import { type Idioma, rota } from "@/lib/i18n/rotas";
@@ -16,7 +16,7 @@ export function metadados(idioma: Idioma): Metadata {
 }
 
 export default function Publicacoes({ idioma }: { idioma: Idioma }) {
-  const { publicacoes, patentes, grupos, pessoas } = conteudoNoIdioma(idioma);
+  const { publicacoes, patentes, grupos, pessoas, site } = conteudoNoIdioma(idioma);
   const pagina = paginaPorSlug("publicacoes", idioma);
   const r = rotulos(idioma).publicacoes;
 
@@ -60,6 +60,14 @@ export default function Publicacoes({ idioma }: { idioma: Idioma }) {
             <dt>{r.pessoasEquipe}</dt>
             <dd>{pessoas.filter((p) => p.ativo).length}</dd>
           </div>
+          {site.atualizacao_lattes && (
+            <div className="numeros-producao__item numeros-producao__item--data">
+              <dt>{r.atualizadoEm}</dt>
+              <dd>
+                <time dateTime={site.atualizacao_lattes}>{formatarDataNumerica(site.atualizacao_lattes, idioma)}</time>
+              </dd>
+            </div>
+          )}
         </dl>
       </CabecalhoPagina>
 
