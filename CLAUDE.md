@@ -602,6 +602,11 @@ O avanço científico nacional depende, fundamentalmente, da articulação...
   para quem fechou o anterior.
 - `temas_grupos`: os grupos antigos também usam "computação científica", além
   dos temas da seção 6.4.
+- `atualizacao_lattes` (opcional, data `AAAA-MM-DD`; pedido do usuário em 2026-12-01): data da
+  última atualização a partir do Lattes, gravada por `web_scraping/get_lattes_data_v2.py` a cada
+  execução (não na simulação nem com `--pular-download`). Aparece no 4º cartão do topo de
+  `/publicacoes/`, "Atualizado em" (formato numérico, `formatarDataNumerica`), ao lado de
+  "Pessoas na equipe". Sem o campo, o cartão não aparece.
 - **Corrigir** no rodapé: o link do GitHub aponta para
   `ipencnensp/interaswebsite` (repositório antigo) e o do Twitter aponta só
   para `twitter.com`. Perguntar ao usuário quais links usar.
@@ -992,6 +997,22 @@ usuário.
 - **Novo vídeo ou patente:** acrescentar em `videos.json` ou `patentes.json`.
 - **Grupos e páginas institucionais:** editar `grupos.json` ou `paginas.json`.
 - **Aviso no topo do site:** editar `anuncio` em `site.json`.
+
+### 11.4.1 Atualização automática pelo Lattes (desde 2026-12-01)
+
+- Em 2026-12 o CNPq trocou a exibição do Lattes (`busca-cv-lattes.cnpq.br`) e o scriptLattes
+  parou de funcionar; a pasta `web_scraping/scriptLattes/` foi removida (está no histórico do Git).
+- `web_scraping/get_lattes_data_v2.py` abre cada currículo num Chrome sem janela (Selenium) e lê
+  as respostas que a própria página recebe; depois usa as funções de `get_lattes_data.py` (v1,
+  que não roda mais sozinho) para atualizar `content/`. A lista de pesquisadores fica no próprio
+  arquivo (`PESQUISADORES`: id Lattes, nome, período, grupo). Dependências:
+  `web_scraping/requirements.txt` (venv local em `web_scraping/.venv`, fora do Git).
+- Diferenças do v1: autores cortados ("et.al") dos artigos novos completados pelo OpenAlex
+  (`fonte_autores`); fotos só para quem não tem (o site novo só dá miniaturas); 3 min de pausa
+  entre currículos por padrão (`--pausa`), porque o CNPq bloqueia acessos seguidos.
+- `.github/workflows/lattes.yml` (pedido do usuário em 2026-12-01): toda segunda às 6h (Brasília)
+  ou à mão, roda o v2 e abre um pull request (`lattes/atualizacao`) com as mudanças e o
+  relatório para revisão. Grava a data em `site.json` (`atualizacao_lattes`, seção 6.9).
 
 ### 11.5 Comandos
 

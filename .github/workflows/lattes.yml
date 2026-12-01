@@ -1,0 +1,88 @@
+# Atualização semanal do site a partir do Lattes (web_scraping/get_lattes_data_v2.py).
+#
+# Baixa os currículos do site novo do Lattes (3 min de pausa entre cada um, para o CNPq
+# não bloquear: ~1h40 para os 30 pesquisadores), atualiza content/ e abre um pull request
+# com as mudanças e o relatório, para revisão antes de entrar na main (CLAUDE.md, seção 11).
+# Também atualiza a data do cartão "Atualizado em" de /publicacoes/ (site.json).
+#
+# Rodar à mão: aba Actions > "Atualização pelo Lattes" > Run workflow.
+# Requer, em Settings > Actions > General > Workflow permissions:
+#   "Allow GitHub Actions to create and approve pull requests".
+# Segredo opcional: OPENALEX_API_KEY (Settings > Secrets and variables > Actions).
+
+name: Atualização pelo Lattes
+
+on:
+  schedule:
+    - cron: "0 9 * * 1" # toda segunda-feira, 9h UTC (6h em Brasília)
+  workflow_dispatch:
+    inputs:
+      pausa:
+        description: "Segundos de pausa entre um currículo e outro"
+        default: "180"
+        required: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: lattes
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Instalar dependências do site (para validar o conteúdo)
+        run: npm ci
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: web_scraping/requirements.txt
+
+      - name: Instalar dependências do script (Selenium)
+        run: pip install -r web_scraping/requirements.txt
+
+      # O Google Chrome já vem instalado no ubuntu-latest; o Selenium baixa o driver compatível.
+      - name: Baixar os currículos e atualizar o conteúdo
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: python web_scraping/get_lattes_data_v2.py --pausa "${{ github.event.inputs.pausa || '180' }}"
+
+      - name: Data do relatório
+        id: data
+        run: echo "hoje=$(date -u +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
+
+      - name: Abrir pull request com as mudanças
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: lattes/atualizacao
+          delete-branch: true
+          add-paths: |
+            content/
+            public/fotos/pessoas/
+            web_scraping/relatorio-lattes-*.md
+          commit-message: "Atualização pelo Lattes (${{ steps.data.outputs.hoje }})"
+          title: "Atualização pelo Lattes (${{ steps.data.outputs.hoje }})"
+          body-path: web_scraping/relatorio-lattes-${{ steps.data.outputs.hoje }}.md
+          labels: lattes
+
+      # Em caso de erro, guarda as respostas baixadas do Lattes para investigar.
+      - name: Guardar o cache dos currículos
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lattes-cache
+          path: web_scraping/lattes_v2/cache/
+          retention-days: 7

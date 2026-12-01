@@ -24,7 +24,9 @@ npm-debug.log*
 # vercel
 .vercel
 
-# scriptLattes (web_scraping/scriptLattes): currículos baixados e JSON gerados a cada
-# execução; o venv e o chromedriver já são ignorados pelo .gitignore da própria pasta
-/web_scraping/scriptLattes/interas/lattes/
 **/__pycache__/
+
+# get_lattes_data_v2.py: respostas do site novo do Lattes guardadas a cada execução,
+# e o venv com o Selenium (web_scraping/requirements.txt)
+/web_scraping/lattes_v2/
+/web_scraping/.venv/

@@ -1,0 +1,3 @@
+# Dependências do get_lattes_data_v2.py (o resto é biblioteca padrão do Python).
+# Instalar: python3 -m venv web_scraping/.venv && web_scraping/.venv/bin/pip install -r web_scraping/requirements.txt
+selenium>=4.54
