@@ -14,7 +14,7 @@ name: Atualização pelo Lattes
 
 on:
   schedule:
-    - cron: "0 9 * * 1" # toda segunda-feira, 9h UTC (6h em Brasília)
+    - cron: "0 7 * * 1" # toda segunda-feira, 7h UTC (4h em Brasília)
   workflow_dispatch:
     inputs:
       pausa:

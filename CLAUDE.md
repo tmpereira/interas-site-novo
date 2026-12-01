@@ -1010,7 +1010,7 @@ usuário.
 - Diferenças do v1: autores cortados ("et.al") dos artigos novos completados pelo OpenAlex
   (`fonte_autores`); fotos só para quem não tem (o site novo só dá miniaturas); 3 min de pausa
   entre currículos por padrão (`--pausa`), porque o CNPq bloqueia acessos seguidos.
-- `.github/workflows/lattes.yml` (pedido do usuário em 2026-12-01): toda segunda às 6h (Brasília)
+- `.github/workflows/lattes.yml` (pedido do usuário em 2026-12-01): toda segunda às 4h (Brasília)
   ou à mão, roda o v2 e abre um pull request (`lattes/atualizacao`) com as mudanças e o
   relatório para revisão. Grava a data em `site.json` (`atualizacao_lattes`, seção 6.9).
 
