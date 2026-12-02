@@ -356,9 +356,9 @@
         "09698043"
       ],
       "editora": null,
-      "quantidade_publicacoes": 14,
+      "quantidade_publicacoes": 15,
       "primeiro_ano": 2020,
-      "ultimo_ano": 2026
+      "ultimo_ano": 2027
     },
     {
       "slug": "applied-spectroscopy",
@@ -1467,6 +1467,19 @@
       "quantidade_publicacoes": 2,
       "primeiro_ano": 2020,
       "ultimo_ano": 2021
+    },
+    {
+      "slug": "cytokine",
+      "nome": "CYTOKINE",
+      "abreviacao": null,
+      "issn": [
+        "1043-4666"
+      ],
+      "editora": null,
+      "fonte": "lattes-2026-12-02",
+      "quantidade_publicacoes": 1,
+      "primeiro_ano": 2027,
+      "ultimo_ano": 2027
     },
     {
       "slug": "dalton-transactions",
@@ -2722,9 +2735,9 @@
         "00222313"
       ],
       "editora": null,
-      "quantidade_publicacoes": 5,
+      "quantidade_publicacoes": 6,
       "primeiro_ano": 2020,
-      "ultimo_ano": 2025
+      "ultimo_ano": 2027
     },
     {
       "slug": "journal-of-materials-processing-technology",
@@ -2813,9 +2826,9 @@
       ],
       "editora": null,
       "fonte": "lattes-2026-11-09",
-      "quantidade_publicacoes": 1,
+      "quantidade_publicacoes": 2,
       "primeiro_ano": 2021,
-      "ultimo_ano": 2021
+      "ultimo_ano": 2027
     },
     {
       "slug": "journal-of-oral-and-maxillofacial-pathology",
@@ -3465,7 +3478,7 @@
         "2673-8929"
       ],
       "editora": null,
-      "quantidade_publicacoes": 2,
+      "quantidade_publicacoes": 3,
       "primeiro_ano": 2025,
       "ultimo_ano": 2026
     },
@@ -3860,9 +3873,9 @@
         "13688375"
       ],
       "editora": null,
-      "quantidade_publicacoes": 9,
+      "quantidade_publicacoes": 10,
       "primeiro_ano": 2020,
-      "ultimo_ano": 2025
+      "ultimo_ano": 2026
     },
     {
       "slug": "oral-surgery-oral-medicine-oral-pathology-and-oral-radiology",
@@ -4293,9 +4306,9 @@
         "13504487"
       ],
       "editora": null,
-      "quantidade_publicacoes": 6,
+      "quantidade_publicacoes": 7,
       "primeiro_ano": 2020,
-      "ultimo_ano": 2026
+      "ultimo_ano": 2027
     },
     {
       "slug": "radiation-physics-and-chemistry",
@@ -4306,9 +4319,9 @@
         "0969806X"
       ],
       "editora": null,
-      "quantidade_publicacoes": 24,
+      "quantidade_publicacoes": 25,
       "primeiro_ano": 2020,
-      "ultimo_ano": 2026
+      "ultimo_ano": 2027
     },
     {
       "slug": "radiation-research",
