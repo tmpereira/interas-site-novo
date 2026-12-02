@@ -1,4 +1,4 @@
-# Atualização semanal do site a partir do Lattes (web_scraping/get_lattes_data_v2.py).
+# Atualização diária do site a partir do Lattes (web_scraping/get_lattes_data_v2.py).
 #
 # Baixa os currículos do site novo do Lattes (3 min de pausa entre cada um, para o CNPq
 # não bloquear: ~1h40 para os 30 pesquisadores), atualiza content/ e faz commit e push
@@ -15,7 +15,7 @@ name: Atualização pelo Lattes
 
 on:
   schedule:
-    - cron: "0 7 * * 1" # toda segunda-feira, 7h UTC (4h em Brasília)
+    - cron: "0 6 * * *" # todos os dias, 6h UTC (3h em Brasília; pedido do usuário em 2026-12-02)
   workflow_dispatch:
     inputs:
       pausa:
