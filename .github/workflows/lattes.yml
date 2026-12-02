@@ -1,7 +1,7 @@
-# Atualização diária do site a partir do Lattes (web_scraping/get_lattes_data_v2.py).
+# Atualização do site (dias úteis) a partir do Lattes (web_scraping/get_lattes_data_v2.py).
 #
-# Baixa os currículos do site novo do Lattes (3 min de pausa entre cada um, para o CNPq
-# não bloquear: ~1h40 para os 30 pesquisadores), atualiza content/ e faz commit e push
+# Baixa os currículos do site novo do Lattes (1 min de pausa entre cada um, para o CNPq
+# não bloquear: ~40 min para os 30 pesquisadores), atualiza content/ e faz commit e push
 # direto na main, com o relatório em web_scraping/relatorio-lattes-<data>.md (pedido do
 # usuário em 2026-12-01; antes abria um pull request para revisão).
 # Também atualiza a data do cartão "Atualizado em" de /publicacoes/ (site.json).
@@ -15,12 +15,12 @@ name: Atualização pelo Lattes
 
 on:
   schedule:
-    - cron: "0 6 * * *" # todos os dias, 6h UTC (3h em Brasília; pedido do usuário em 2026-12-02)
+    - cron: "0 6 * * 1-5" # segunda a sexta, 6h UTC (3h em Brasília; pedido do usuário em 2026-12-02)
   workflow_dispatch:
     inputs:
       pausa:
         description: "Segundos de pausa entre um currículo e outro"
-        default: "180"
+        default: "60"
         required: false
 
 permissions:
@@ -61,7 +61,7 @@ jobs:
       - name: Baixar os currículos e atualizar o conteúdo
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
-        run: python web_scraping/get_lattes_data_v2.py --pausa "${{ github.event.inputs.pausa || '180' }}"
+        run: python web_scraping/get_lattes_data_v2.py --pausa "${{ github.event.inputs.pausa || '60' }}"
 
       # O script já roda `npm run validar` e para com erro se o conteúdo estiver inválido;
       # nesse caso este passo nem chega a rodar e nada vai para a main.
@@ -75,7 +75,7 @@ jobs:
             exit 0
           fi
           git commit -m "Atualização pelo Lattes ($(date -u +%Y-%m-%d))"
-          # A execução leva ~1h40; se alguém mandou commits para a main nesse meio tempo,
+          # A execução leva ~40 min; se alguém mandou commits para a main nesse meio tempo,
           # reaplica a atualização por cima deles antes de enviar. O package-lock.json
           # alterado pelo npm install não entra no commit; é descartado aqui.
           git checkout -- package-lock.json 2>/dev/null || true
