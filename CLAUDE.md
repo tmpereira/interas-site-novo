@@ -1008,9 +1008,9 @@ usuário.
   arquivo (`PESQUISADORES`: id Lattes, nome, período, grupo). Dependências:
   `web_scraping/requirements.txt` (venv local em `web_scraping/.venv`, fora do Git).
 - Diferenças do v1: autores cortados ("et.al") dos artigos novos completados pelo OpenAlex
-  (`fonte_autores`); fotos só para quem não tem (o site novo só dá miniaturas); 1 min de pausa
+  (`fonte_autores`); fotos só para quem não tem (o site novo só dá miniaturas); 30 s de pausa
   entre currículos por padrão (`--pausa`), porque o CNPq bloqueia acessos seguidos.
-- `.github/workflows/lattes.yml` (pedido do usuário em 2026-12-01): de segunda a sexta às 3h (Brasília; antes era toda segunda às 4h, mudado a pedido do usuário em 2026-12-02)
+- `.github/workflows/lattes.yml` (pedido do usuário em 2026-12-01): toda segunda-feira às 2h (Brasília; pedido do usuário em 2026-12-03; antes foi toda segunda às 4h e, depois, de segunda a sexta às 3h)
   ou à mão, roda o v2 e, se `npm run validar` passar, faz **commit e push direto na `main`**
   (sem pull request; mudança pedida pelo usuário em 2026-12-01), com o relatório em
   `web_scraping/relatorio-lattes-<data>.md`. Grava a data em `site.json` (`atualizacao_lattes`,

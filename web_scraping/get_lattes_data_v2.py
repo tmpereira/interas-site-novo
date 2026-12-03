@@ -51,10 +51,10 @@ Uso (a partir da raiz do projeto ou de qualquer pasta):
   python3 web_scraping/get_lattes_data_v2.py --ids 3524890504250775 5165041200948847  # só esses
   python3 web_scraping/get_lattes_data_v2.py --desde 2023     # artigos e patentes a partir de 2023
   python3 web_scraping/get_lattes_data_v2.py --mostrar-chrome # abre o Chrome com janela (depuração)
-  python3 web_scraping/get_lattes_data_v2.py --pausa 10       # 10 s entre currículos (padrão: 60 s)
+  python3 web_scraping/get_lattes_data_v2.py --pausa 10       # 10 s entre currículos (padrão: 30 s)
 
-Tempo: cada currículo leva ~15 s, mais a pausa (1 min por padrão, para não ser bloqueado
-pelo CNPq). Com os 30 pesquisadores, ~40 min.
+Tempo: cada currículo leva ~15 s, mais a pausa (30 s por padrão, para não ser bloqueado
+pelo CNPq). Com os 30 pesquisadores, ~25 min.
 """
 
 from __future__ import annotations
@@ -158,9 +158,9 @@ API = "busca-cv-lattes-api.cnpq.br/busca-textual-api/v1/"
 ESPERA_MAXIMA = 90
 # Pausa entre um currículo e outro, e esperas quando o CNPq recusa a conexão (segundos).
 # Sem pausa, depois de uns 20 currículos seguidos o CNPq passou a dar ERR_CONNECTION_RESET.
-# Padrão de 1 min, pensado para o GitHub Actions (30 currículos ≈ 40 min; era 3 min até 2026-12-02); localmente dá
+# Padrão de 30 s, pensado para o GitHub Actions (30 currículos ≈ 25 min; era 3 min até 2026-12-02 e 1 min até 2026-12-03); localmente dá
 # para encurtar com --pausa (ex.: --pausa 10).
-PAUSA_ENTRE_CURRICULOS = 60
+PAUSA_ENTRE_CURRICULOS = 30
 ESPERAS_BLOQUEIO = [120, 300, 600]
 
 SUBTIPO_ARTIGO = "Artigos Completos publicados em periódicos"
