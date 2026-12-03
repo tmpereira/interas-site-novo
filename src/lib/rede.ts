@@ -131,7 +131,8 @@ export function redeCoautoria(): Rede {
       isolados: nos.filter((n) => contagem.has(n.slug) && !conectados.has(n.slug)).map((n) => ({ slug: n.slug, nome: n.nome })),
     };
   };
-  // Um período por ano que tenha alguma coautoria entre membros
+  // Um período por ano com algum artigo de membro, mesmo sem coautoria entre membros: as pílulas
+  // são as mesmas do mapa de colaboração internacional, que precisa de todos os anos
   const anos = [...new Set(publicacoes.map((p) => p.ano))].sort((a, b) => a - b);
   const porAno = anos
     .map((ano) =>
@@ -141,7 +142,7 @@ export function redeCoautoria(): Rede {
         publicacoes.filter((p) => p.ano === ano),
       ),
     )
-    .filter((p) => p.arestas.length > 0);
+    .filter((p) => Object.keys(p.publicacoes).length > 0);
   return {
     largura: LARGURA,
     altura: ALTURA,

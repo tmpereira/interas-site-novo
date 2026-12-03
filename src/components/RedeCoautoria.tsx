@@ -119,43 +119,45 @@ export default function RedeCoautoria({ idioma, rede, periodo, rotuloPeriodo, se
         <p className="rede-coautoria__nota">{r.isolados(rotuloPeriodo, periodo.isolados.map((i) => i.nome).join(", "))}</p>
       )}
 
-      <details ref={tabela} className="rede-coautoria__tabela">
-        <summary>{r.verTabela(periodo.arestas.length)}</summary>
-        <div className="tabela-alunos__rolagem">
-          <table className="tabela-alunos tabela-alunos--resumo">
-            <thead>
-              <tr>
-                <th scope="col">{r.membro}</th>
-                <th scope="col">{r.membro}</th>
-                <th scope="col" className="tabela-alunos__numero">
-                  {r.artigosJuntos}
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              {pares.daPagina.map((a) => (
-                <tr key={`${a.a}|${a.b}`}>
-                  <td>{porSlug.get(a.a)?.nome}</td>
-                  <td>{porSlug.get(a.b)?.nome}</td>
-                  <td className="tabela-alunos__numero">{a.peso}</td>
+      {periodo.arestas.length > 0 && (
+        <details ref={tabela} className="rede-coautoria__tabela">
+          <summary>{r.verTabela(periodo.arestas.length)}</summary>
+          <div className="tabela-alunos__rolagem">
+            <table className="tabela-alunos tabela-alunos--resumo">
+              <thead>
+                <tr>
+                  <th scope="col">{r.membro}</th>
+                  <th scope="col">{r.membro}</th>
+                  <th scope="col" className="tabela-alunos__numero">
+                    {r.artigosJuntos}
+                  </th>
                 </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-        {paresOrdenados.length > 0 && (
-          <Paginacao
-            idioma={idioma}
-            pagina={pares.pagina}
-            totalPaginas={pares.totalPaginas}
-            porPagina={pares.porPagina}
-            aoMudarPagina={pares.irPara}
-            aoMudarPorPagina={pares.setPorPagina}
-            rotuloPorPagina={r.porPagina}
-            rotuloPaginas={r.paginas}
-          />
-        )}
-      </details>
+              </thead>
+              <tbody>
+                {pares.daPagina.map((a) => (
+                  <tr key={`${a.a}|${a.b}`}>
+                    <td>{porSlug.get(a.a)?.nome}</td>
+                    <td>{porSlug.get(a.b)?.nome}</td>
+                    <td className="tabela-alunos__numero">{a.peso}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          {paresOrdenados.length > 0 && (
+            <Paginacao
+              idioma={idioma}
+              pagina={pares.pagina}
+              totalPaginas={pares.totalPaginas}
+              porPagina={pares.porPagina}
+              aoMudarPagina={pares.irPara}
+              aoMudarPorPagina={pares.setPorPagina}
+              rotuloPorPagina={r.porPagina}
+              rotuloPaginas={r.paginas}
+            />
+          )}
+        </details>
+      )}
     </figure>
   );
 }
