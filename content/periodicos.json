@@ -906,9 +906,9 @@
         "1432-0800"
       ],
       "editora": null,
-      "quantidade_publicacoes": 1,
+      "quantidade_publicacoes": 2,
       "primeiro_ano": 2024,
-      "ultimo_ano": 2024
+      "ultimo_ano": 2026
     },
     {
       "slug": "bulletin-of-the-american-meteorological-society",
@@ -3315,7 +3315,7 @@
         "0025326X"
       ],
       "editora": null,
-      "quantidade_publicacoes": 10,
+      "quantidade_publicacoes": 11,
       "primeiro_ano": 2020,
       "ultimo_ano": 2026
     },
@@ -3542,6 +3542,19 @@
         "19330219"
       ],
       "editora": null,
+      "quantidade_publicacoes": 1,
+      "primeiro_ano": 2026,
+      "ultimo_ano": 2026
+    },
+    {
+      "slug": "mutation-research-genetic-toxicology-and-environmental-mutagenesis",
+      "nome": "MUTATION RESEARCH-GENETIC TOXICOLOGY AND ENVIRONMENTAL MUTAGENESIS",
+      "abreviacao": null,
+      "issn": [
+        "1383-5718"
+      ],
+      "editora": null,
+      "fonte": "lattes-2026-12-14",
       "quantidade_publicacoes": 1,
       "primeiro_ano": 2026,
       "ultimo_ano": 2026
