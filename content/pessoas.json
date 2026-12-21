@@ -27,8 +27,8 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5011563150",
       "indice_h": 42,
-      "citacoes": 5568,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 5602,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 119
     },
     {
@@ -57,8 +57,8 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5072046306",
       "indice_h": 24,
-      "citacoes": 2013,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 2026,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 42
     },
     {
@@ -86,8 +86,8 @@
       "foto_fonte": "lattes-2026-11-09",
       "openalex": "https://openalex.org/A5065455153",
       "indice_h": 20,
-      "citacoes": 1496,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 1502,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 57
     },
     {
@@ -113,9 +113,9 @@
       "ativo": true,
       "foto_fonte": "lattes-2026-11-09",
       "openalex": "https://openalex.org/A5064248171",
-      "indice_h": 20,
-      "citacoes": 1353,
-      "fonte_metricas": "openalex-2026-12-14",
+      "indice_h": 21,
+      "citacoes": 1367,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 38
     },
     {
@@ -143,8 +143,8 @@
       "foto_fonte": "lattes-2026-11-09",
       "openalex": "https://openalex.org/A5049034714",
       "indice_h": 11,
-      "citacoes": 1081,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 1095,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 11
     },
     {
@@ -172,8 +172,8 @@
       "foto_fonte": "lattes-2026-11-09",
       "openalex": "https://openalex.org/A5013281360",
       "indice_h": 23,
-      "citacoes": 1730,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 1742,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 38
     },
     {
@@ -201,9 +201,9 @@
       "foto_fonte": "lattes-2026-11-09",
       "openalex": "https://openalex.org/A5066664220",
       "indice_h": 26,
-      "citacoes": 2420,
-      "fonte_metricas": "openalex-2026-12-14",
-      "indice_i10": 54
+      "citacoes": 2452,
+      "fonte_metricas": "openalex-2026-12-21",
+      "indice_i10": 55
     },
     {
       "slug": "ariel-escobar",
@@ -227,8 +227,8 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5001635104",
       "indice_h": 26,
-      "citacoes": 1971,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 1977,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 40
     },
     {
@@ -256,8 +256,8 @@
       "foto_fonte": "lattes-2026-11-09",
       "openalex": "https://openalex.org/A5001700175",
       "indice_h": 10,
-      "citacoes": 334,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 336,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 10
     },
     {
@@ -285,8 +285,8 @@
       "foto_fonte": "lattes-2026-11-09",
       "openalex": "https://openalex.org/A5062523583",
       "indice_h": 11,
-      "citacoes": 354,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 356,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 12
     },
     {
@@ -314,9 +314,9 @@
       "foto_fonte": "lattes-2026-11-09",
       "openalex": "https://openalex.org/A5052279858",
       "indice_h": 27,
-      "citacoes": 2501,
-      "fonte_metricas": "openalex-2026-12-14",
-      "indice_i10": 63
+      "citacoes": 2511,
+      "fonte_metricas": "openalex-2026-12-21",
+      "indice_i10": 64
     },
     {
       "slug": "emerson-soares-bernardes",
@@ -342,8 +342,8 @@
       "foto_fonte": "lattes-2026-11-09",
       "openalex": "https://openalex.org/A5051348893",
       "indice_h": 26,
-      "citacoes": 2082,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 2098,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 51
     },
     {
@@ -371,9 +371,9 @@
       "foto_fonte": "lattes-2026-11-09",
       "openalex": "https://openalex.org/A5049808068",
       "indice_h": 20,
-      "citacoes": 1241,
-      "fonte_metricas": "openalex-2026-12-14",
-      "indice_i10": 25
+      "citacoes": 1265,
+      "fonte_metricas": "openalex-2026-12-21",
+      "indice_i10": 26
     },
     {
       "slug": "joao-loures-salinet-junior",
@@ -422,8 +422,8 @@
       "foto_fonte": "lattes-2026-11-09",
       "openalex": "https://openalex.org/A5112524797",
       "indice_h": 15,
-      "citacoes": 667,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 675,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 18
     },
     {
@@ -450,9 +450,9 @@
       "foto_fonte": "lattes-2026-11-09",
       "openalex": "https://openalex.org/A5009998199",
       "indice_h": 16,
-      "citacoes": 630,
-      "fonte_metricas": "openalex-2026-12-14",
-      "indice_i10": 20
+      "citacoes": 640,
+      "fonte_metricas": "openalex-2026-12-21",
+      "indice_i10": 21
     },
     {
       "slug": "marcus-paulo-raele",
@@ -478,8 +478,8 @@
       "foto_fonte": "lattes-2026-11-09",
       "openalex": "https://openalex.org/A5067889635",
       "indice_h": 11,
-      "citacoes": 382,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 388,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 11
     },
     {
@@ -530,8 +530,8 @@
       "foto_fonte": "lattes-2026-11-09",
       "openalex": "https://openalex.org/A5010996160",
       "indice_h": 7,
-      "citacoes": 156,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 157,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 5
     },
     {
@@ -559,8 +559,8 @@
       "foto_fonte": "lattes-2026-11-09",
       "openalex": "https://openalex.org/A5067107112",
       "indice_h": 51,
-      "citacoes": 9359,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 9421,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 124
     },
     {
@@ -589,7 +589,7 @@
       "openalex": "https://openalex.org/A5005588954",
       "indice_h": 6,
       "citacoes": 128,
-      "fonte_metricas": "openalex-2026-12-14",
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 3
     },
     {
@@ -617,9 +617,9 @@
       "foto_fonte": "lattes-2026-11-09",
       "openalex": "https://openalex.org/A5041784947",
       "indice_h": 33,
-      "citacoes": 4046,
-      "fonte_metricas": "openalex-2026-12-14",
-      "indice_i10": 94
+      "citacoes": 4070,
+      "fonte_metricas": "openalex-2026-12-21",
+      "indice_i10": 95
     },
     {
       "slug": "orlando-rodrigues-junior",
@@ -645,8 +645,8 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5062784098",
       "indice_h": 13,
-      "citacoes": 720,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 733,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 15
     },
     {
@@ -673,8 +673,8 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5031180468",
       "indice_h": 29,
-      "citacoes": 2637,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 2653,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 48
     },
     {
@@ -720,8 +720,8 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5090625304",
       "indice_h": 14,
-      "citacoes": 764,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 779,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 17
     },
     {
@@ -746,8 +746,8 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5081236691",
       "indice_h": 5,
-      "citacoes": 120,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 121,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 4
     },
     {
@@ -774,7 +774,7 @@
       "openalex": "https://openalex.org/A5114472474",
       "indice_h": 0,
       "citacoes": 0,
-      "fonte_metricas": "openalex-2026-12-14",
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 0
     },
     {
@@ -843,9 +843,9 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5072773499",
       "indice_h": 95,
-      "citacoes": 35493,
-      "fonte_metricas": "openalex-2026-12-14",
-      "indice_i10": 498
+      "citacoes": 35785,
+      "fonte_metricas": "openalex-2026-12-21",
+      "indice_i10": 499
     },
     {
       "slug": "john-michael-girkin",
@@ -869,9 +869,9 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5040309588",
       "indice_h": 41,
-      "citacoes": 5378,
-      "fonte_metricas": "openalex-2026-12-14",
-      "indice_i10": 99
+      "citacoes": 5430,
+      "fonte_metricas": "openalex-2026-12-21",
+      "indice_i10": 100
     },
     {
       "slug": "juan-jose-nogueira",
@@ -896,8 +896,8 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5031304454",
       "indice_h": 22,
-      "citacoes": 1706,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 1725,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 48
     },
     {
@@ -922,9 +922,9 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5071702024",
       "indice_h": 38,
-      "citacoes": 9382,
-      "fonte_metricas": "openalex-2026-12-14",
-      "indice_i10": 130
+      "citacoes": 9458,
+      "fonte_metricas": "openalex-2026-12-21",
+      "indice_i10": 131
     },
     {
       "slug": "nicholas-stone",
@@ -1011,9 +1011,9 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5082839273",
       "indice_h": 36,
-      "citacoes": 3674,
-      "fonte_metricas": "openalex-2026-12-14",
-      "indice_i10": 88
+      "citacoes": 3707,
+      "fonte_metricas": "openalex-2026-12-21",
+      "indice_i10": 89
     },
     {
       "slug": "adamo-ferreira-gomes-do-monte",
@@ -1040,8 +1040,8 @@
       "foto_fonte": "lattes-2026-11-09",
       "openalex": "https://openalex.org/A5075081355",
       "indice_h": 15,
-      "citacoes": 777,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 786,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 25
     },
     {
@@ -1068,8 +1068,8 @@
       "foto_fonte": "lattes-2026-11-09",
       "openalex": "https://openalex.org/A5047790822",
       "indice_h": 43,
-      "citacoes": 4983,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 5024,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 100
     },
     {
@@ -1096,8 +1096,8 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5059515392",
       "indice_h": 21,
-      "citacoes": 1290,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 1297,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 47
     },
     {
@@ -1124,8 +1124,8 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5010490030",
       "indice_h": 16,
-      "citacoes": 1002,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 1006,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 23
     },
     {
@@ -1156,9 +1156,9 @@
       "foto_fonte": "lattes-2026-11-09",
       "openalex": "https://openalex.org/A5020861481",
       "indice_h": 32,
-      "citacoes": 4025,
-      "fonte_metricas": "openalex-2026-12-14",
-      "indice_i10": 105
+      "citacoes": 4065,
+      "fonte_metricas": "openalex-2026-12-21",
+      "indice_i10": 106
     },
     {
       "slug": "luciano-bachmann",
@@ -1185,8 +1185,8 @@
       "foto_fonte": "lattes-2026-11-09",
       "openalex": "https://openalex.org/A5035888755",
       "indice_h": 35,
-      "citacoes": 3526,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 3562,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 76
     },
     {
@@ -1214,10 +1214,10 @@
       "ativo": true,
       "foto_fonte": "lattes-2026-11-09",
       "openalex": "https://openalex.org/A5001981967",
-      "indice_h": 27,
-      "citacoes": 1947,
-      "fonte_metricas": "openalex-2026-12-14",
-      "indice_i10": 45
+      "indice_h": 28,
+      "citacoes": 2026,
+      "fonte_metricas": "openalex-2026-12-21",
+      "indice_i10": 46
     },
     {
       "slug": "patricia-aparecida-da-ana",
@@ -1244,8 +1244,8 @@
       "foto_fonte": "lattes-2026-11-09",
       "openalex": "https://openalex.org/A5034603161",
       "indice_h": 21,
-      "citacoes": 1545,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 1559,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 37
     },
     {
@@ -1273,8 +1273,8 @@
       "foto_fonte": "lattes-2026-11-09",
       "openalex": "https://openalex.org/A5032445632",
       "indice_h": 10,
-      "citacoes": 425,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 429,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 11
     },
     {
@@ -1301,8 +1301,8 @@
       "openalex": "https://openalex.org/A5113916934",
       "indice_h": 6,
       "indice_i10": 2,
-      "citacoes": 121,
-      "fonte_metricas": "openalex-2026-12-14"
+      "citacoes": 122,
+      "fonte_metricas": "openalex-2026-12-21"
     },
     {
       "slug": "fabio-eduardo-da-costa",
@@ -1347,8 +1347,8 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5068718129",
       "indice_h": 8,
-      "citacoes": 164,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 166,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 7
     },
     {
@@ -1374,8 +1374,8 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5084567716",
       "indice_h": 2,
-      "citacoes": 34,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 35,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 1
     },
     {
@@ -1402,7 +1402,7 @@
       "openalex": "https://openalex.org/A5010864163",
       "indice_h": 4,
       "citacoes": 110,
-      "fonte_metricas": "openalex-2026-12-14",
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 3
     },
     {
@@ -1428,8 +1428,8 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5046696271",
       "indice_h": 6,
-      "citacoes": 273,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 282,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 4
     },
     {
@@ -1455,8 +1455,8 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5060618350",
       "indice_h": 5,
-      "citacoes": 86,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 88,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 3
     },
     {
@@ -1482,8 +1482,8 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5008659427",
       "indice_h": 4,
-      "citacoes": 41,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 42,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 3
     },
     {
@@ -1552,9 +1552,9 @@
       "atuacao_en": "Will evaluate the effectiveness of photobiostimulation in the topics covered by this project.",
       "ativo": true,
       "openalex": "https://openalex.org/A5040912381",
-      "indice_h": 1,
-      "citacoes": 24,
-      "fonte_metricas": "openalex-2026-12-14",
+      "indice_h": 2,
+      "citacoes": 25,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 1
     },
     {
@@ -1580,9 +1580,9 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5018784992",
       "indice_h": 6,
-      "citacoes": 64,
-      "fonte_metricas": "openalex-2026-12-14",
-      "indice_i10": 1
+      "citacoes": 67,
+      "fonte_metricas": "openalex-2026-12-21",
+      "indice_i10": 2
     },
     {
       "slug": "carla-carolina-silva-bandeira",
@@ -1607,8 +1607,8 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5061865678",
       "indice_h": 3,
-      "citacoes": 53,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 54,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 1
     },
     {
@@ -1657,7 +1657,7 @@
       "openalex": "https://openalex.org/A5056614196",
       "indice_h": 6,
       "citacoes": 138,
-      "fonte_metricas": "openalex-2026-12-14",
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 5
     },
     {
@@ -1748,8 +1748,8 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5077352024",
       "indice_h": 5,
-      "citacoes": 133,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 136,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 4
     },
     {
@@ -1776,7 +1776,7 @@
       "openalex": "https://openalex.org/A5040403206",
       "indice_h": 3,
       "citacoes": 41,
-      "fonte_metricas": "openalex-2026-12-14",
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 2
     },
     {
@@ -1825,9 +1825,9 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5055843150",
       "indice_h": 12,
-      "citacoes": 354,
-      "fonte_metricas": "openalex-2026-12-14",
-      "indice_i10": 14
+      "citacoes": 357,
+      "fonte_metricas": "openalex-2026-12-21",
+      "indice_i10": 15
     },
     {
       "slug": "jessica-veronica-da-silva",
@@ -1853,8 +1853,8 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5022351506",
       "indice_h": 4,
-      "citacoes": 47,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 48,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 1
     },
     {
@@ -1902,8 +1902,8 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5013155308",
       "indice_h": 5,
-      "citacoes": 87,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 95,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 4
     },
     {
@@ -1929,7 +1929,7 @@
       "openalex": "https://openalex.org/A5037393080",
       "indice_h": 2,
       "citacoes": 11,
-      "fonte_metricas": "openalex-2026-12-14",
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 0
     },
     {
@@ -1977,8 +1977,8 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5088445956",
       "indice_h": 2,
-      "citacoes": 28,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 29,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 1
     },
     {
@@ -2027,7 +2027,7 @@
       "openalex": "https://openalex.org/A5085416251",
       "indice_h": 4,
       "citacoes": 32,
-      "fonte_metricas": "openalex-2026-12-14",
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 0
     },
     {
@@ -2054,8 +2054,8 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5091038735",
       "indice_h": 8,
-      "citacoes": 261,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 262,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 5
     },
     {
@@ -2126,8 +2126,8 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5088123234",
       "indice_h": 6,
-      "citacoes": 111,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 112,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 4
     },
     {
@@ -2155,8 +2155,8 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5080244225",
       "indice_h": 9,
-      "citacoes": 252,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 257,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 9
     },
     {
@@ -2205,7 +2205,7 @@
       "openalex": "https://openalex.org/A5100598413",
       "indice_h": 1,
       "citacoes": 2,
-      "fonte_metricas": "openalex-2026-12-14",
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 0
     },
     {
@@ -2231,8 +2231,8 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5111397574",
       "indice_h": 2,
-      "citacoes": 10,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 12,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 0
     },
     {
@@ -2260,8 +2260,8 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5046243700",
       "indice_h": 8,
-      "citacoes": 278,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 288,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 5
     },
     {
@@ -2287,8 +2287,8 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5069725659",
       "indice_h": 14,
-      "citacoes": 700,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 709,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 16
     },
     {
@@ -2315,8 +2315,8 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5002717495",
       "indice_h": 21,
-      "citacoes": 1285,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 1299,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 36
     },
     {
@@ -2342,8 +2342,8 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5054283589",
       "indice_h": 7,
-      "citacoes": 380,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 383,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 7
     },
     {
@@ -2370,7 +2370,7 @@
       "openalex": "https://openalex.org/A5134887258",
       "indice_h": 0,
       "citacoes": 0,
-      "fonte_metricas": "openalex-2026-12-14",
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 0
     },
     {
@@ -2419,8 +2419,8 @@
       "ativo": true,
       "openalex": "https://openalex.org/A5083641391",
       "indice_h": 5,
-      "citacoes": 249,
-      "fonte_metricas": "openalex-2026-12-14",
+      "citacoes": 259,
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 3
     },
     {
@@ -2446,7 +2446,7 @@
       "openalex": "https://openalex.org/A5092712048",
       "indice_h": 0,
       "citacoes": 0,
-      "fonte_metricas": "openalex-2026-12-14",
+      "fonte_metricas": "openalex-2026-12-21",
       "indice_i10": 0
     }
   ]

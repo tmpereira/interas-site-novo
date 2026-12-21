@@ -2,6 +2,50 @@
   "$schema": "./schemas/patentes.schema.json",
   "patentes": [
     {
+      "id": "p2026-modelo-padrao-farias",
+      "titulo": "Modelo Padrão Farias (MPF)",
+      "tipo": "software",
+      "autores": [
+        "Farias, M. S.",
+        "Souza, C. D.",
+        "Rostelato, Maria E.C.M."
+      ],
+      "numero": "BR512026009459-3",
+      "orgao": "INPI - Programa de Computador",
+      "data": "2026-10-27",
+      "categorias": [
+        "Software",
+        "INPI"
+      ],
+      "pessoas": [
+        "maria-elisa-chuery-martins-rostelato"
+      ],
+      "conteudo": "### Detalhes do Registro\n\n- **Autores:** Farias, M. S.; Souza, C. D.; Rostelato, Maria E.C.M.\n- **Número do Registro:** BR512026009459-3\n- **Data de Concessão:** 27/10/2026\n- **Data de Registro:** 05/02/2026\n- **Instituição:** INPI - Instituto Nacional da Propriedade Industrial\n- **Instituição(ões) financiadora(s):** Comissão Nacional de Energia Nuclear",
+      "fonte": "lattes-2026-12-21"
+    },
+    {
+      "id": "p2026-processo-controle-preditivo",
+      "titulo": "PROCESSO DE CONTROLE PREDITIVO DA SÍNTESE DE NANOPARTÍCULAS METÁLICAS MEDIANTE DETERMINAÇÃO COMPUTACIONAL DE PARÂMETROS OPERACIONAIS",
+      "tipo": "patente",
+      "autores": [
+        "Farias, M. S.",
+        "Souza, C. D.",
+        "Rostelato, M.E.C.M."
+      ],
+      "numero": "BR10202602270",
+      "orgao": "INPI - Privilégio de Inovação (Depósito)",
+      "data": "2026-09-18",
+      "categorias": [
+        "Privilégio de Inovação",
+        "Depósito"
+      ],
+      "pessoas": [
+        "maria-elisa-chuery-martins-rostelato"
+      ],
+      "conteudo": "### Detalhes da Patente\n\n- **Inventores:** Farias, M. S.; Souza, C. D.; Rostelato, M.E.C.M.\n- **Número do Registro:** BR10202602270\n- **Data de Depósito:** 18/09/2026\n- **Instituição:** INPI - Instituto Nacional da Propriedade Industrial\n- **Instituição(ões) financiadora(s):** Comissão Nacional de Energia Nuclear - CNEN",
+      "fonte": "lattes-2026-12-21"
+    },
+    {
       "id": "p2026-biorreator-perfusao-metodo",
       "titulo": "BIORREATOR DE PERFUSÃO, E, MÉTODO DE CULTIVO E ESTIMULAÇÃO DE TECIDOS BIOLÓGICOS EM UM BIORREATOR DE PERFUSÃO",
       "titulo_en": "Perfusion bioreactor, and method for culturing and stimulating biological tissues in a perfusion bioreactor",
@@ -119,6 +163,30 @@
       "conteudo": "### Detalhes da Patente\n\n- **Inventores:** Cordeiro, M. A.; Cordeiro, M. A.; Oliveira, A. C.; Souza, D.N.\n- **Número do Registro:** BR10202502954\n- **Data de Depósito:** 31/12/2025\n- **Instituição:** INPI - Instituto Nacional da Propriedade Industrial",
       "conteudo_en": "### Patent Details\n\n- **Inventors:** Cordeiro, M. A.; Cordeiro, M. A.; Oliveira, A. C.; Souza, D.N.\n- **Registration Number:** BR10202502954\n- **Filing Date:** December 31, 2025\n- **Institution:** INPI - Instituto Nacional da Propriedade Industrial",
       "fonte": "lattes-2026-11-09"
+    },
+    {
+      "id": "p2025-objeto-simulador-canal",
+      "titulo": "OBJETO SIMULADOR DO CANAL VAGINAL PARA SER UTILIZADO EM TESTES DE BRAQUITERAPIA INTRACAVITÁRIA",
+      "tipo": "patente",
+      "autores": [
+        "Souza, C. D.",
+        "Rostelato, M.E.C.M.",
+        "Flosi, A.",
+        "Bocalletti, K.",
+        "Pellizzon, A. C."
+      ],
+      "numero": "BR10202501420",
+      "orgao": "INPI - Privilégio de Inovação (Depósito)",
+      "data": "2025-07-09",
+      "categorias": [
+        "Privilégio de Inovação",
+        "Depósito"
+      ],
+      "pessoas": [
+        "maria-elisa-chuery-martins-rostelato"
+      ],
+      "conteudo": "### Detalhes da Patente\n\n- **Inventores:** Souza, C. D.; Rostelato, M.E.C.M.; Flosi, A.; Bocalletti, K.; Pellizzon, A. C.\n- **Número do Registro:** BR10202501420\n- **Data de Depósito:** 09/07/2025\n- **Instituição:** INPI - Instituto Nacional da Propriedade Industrial",
+      "fonte": "lattes-2026-12-21"
     },
     {
       "id": "p2025-nanoparticulas-quitosana",
