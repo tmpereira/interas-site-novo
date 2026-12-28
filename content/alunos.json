@@ -864,6 +864,17 @@
       "fonte": "lattes-2026-11-09"
     },
     {
+      "nome": "Osvando da Silva da Conceição",
+      "orientador": "divanizia-do-nascimento-souza",
+      "nivel": "doutorado",
+      "situacao": "em-andamento",
+      "titulo": "Dosimetria com MgB₄O₇",
+      "ano_inicio": 2024,
+      "ano_conclusao": null,
+      "instituicao": "Universidade Federal de Sergipe",
+      "fonte": "lattes-2026-12-28"
+    },
+    {
       "nome": "Marcelo Franklin da Silva Santos",
       "orientador": "divanizia-do-nascimento-souza",
       "nivel": "mestrado",
@@ -1326,6 +1337,61 @@
       "ano_conclusao": 2020,
       "instituicao": "Universidade Federal de Sergipe",
       "fonte": "lattes-2026-10-23"
+    },
+    {
+      "nome": "Ariadne MIreli Rodrigues Santos",
+      "orientador": "divanizia-do-nascimento-souza",
+      "nivel": "iniciacao-cientifica",
+      "situacao": "concluida",
+      "titulo": "Proposição de rotina de procedimentos de uso de fantomas para treinamento em radioterapia",
+      "ano_inicio": null,
+      "ano_conclusao": 2026,
+      "instituicao": "Universidade Federal de Sergipe",
+      "fonte": "lattes-2026-12-28"
+    },
+    {
+      "nome": "Marcelo Luis dos Santos Filho",
+      "orientador": "divanizia-do-nascimento-souza",
+      "nivel": "iniciacao-cientifica",
+      "situacao": "concluida",
+      "titulo": "Dosimetria clínica com novos materiais baseados em CaSO4",
+      "ano_inicio": null,
+      "ano_conclusao": 2025,
+      "instituicao": "Universidade Federal de Sergipe",
+      "fonte": "lattes-2026-12-28"
+    },
+    {
+      "nome": "Edesio Gabriel Batista Vasconcelos",
+      "orientador": "divanizia-do-nascimento-souza",
+      "nivel": "iniciacao-cientifica",
+      "situacao": "concluida",
+      "titulo": "Banco de dados para consulta de informações radioterápicas paciais de tecidos tabulados",
+      "ano_inicio": null,
+      "ano_conclusao": 2025,
+      "instituicao": "Universidade Federal de Sergipe",
+      "fonte": "lattes-2026-12-28"
+    },
+    {
+      "nome": "Alanna Santos",
+      "orientador": "divanizia-do-nascimento-souza",
+      "nivel": "iniciacao-cientifica",
+      "situacao": "concluida",
+      "titulo": "Objeto simulador para procedimentos dosimétricos de feixes de braquiterapia",
+      "ano_inicio": null,
+      "ano_conclusao": 2024,
+      "instituicao": "Universidade Federal de Sergipe",
+      "fonte": "lattes-2026-12-28"
+    },
+    {
+      "nome": "Niele de Oliveira Moreira",
+      "orientador": "divanizia-do-nascimento-souza",
+      "nivel": "iniciacao-cientifica",
+      "situacao": "concluida",
+      "titulo": "Trajetórias profissionais das egressas dos programas de Pós-Graduação em Física e em Ensino de Física",
+      "ano_inicio": null,
+      "ano_conclusao": 2023,
+      "instituicao": "Universidade Federal de Sergipe",
+      "fonte": "lattes-2026-12-28"
     },
     {
       "nome": "Claudiane Fukuchi",
@@ -5704,6 +5770,50 @@
       "ano_conclusao": null,
       "instituicao": "Universidade Federal de Pernambuco",
       "fonte": "lattes-2026-12-21"
+    },
+    {
+      "nome": "Joana Matias de Lima",
+      "orientador": "elvis-joacir-de-franca",
+      "nivel": "iniciacao-cientifica",
+      "situacao": "em-andamento",
+      "titulo": "USO DO IMAGEAMENTO MOLECULAR POR [18F]FDG/PET PARA AVALIAÇÃO DOS EFEITOS ANTITUMORAL E RADIOPROTETOR DE SUPLEMENTO NUTRACÊUTICO À BASE DE PANC EM MODELOS PRÉ-CLÍNICOS",
+      "ano_inicio": 2026,
+      "ano_conclusao": null,
+      "instituicao": "Universidade Federal de Pernambuco",
+      "fonte": "lattes-2026-12-28"
+    },
+    {
+      "nome": "Geylane Caroline de Andrade Araujo",
+      "orientador": "elvis-joacir-de-franca",
+      "nivel": "iniciacao-cientifica",
+      "situacao": "em-andamento",
+      "titulo": "Avaliação da atividade antioxidante de um blend nutracêutico à base de Plantas Alimentícias Não Convencionais (PANC) em modelos celulares experimentais.",
+      "ano_inicio": 2026,
+      "ano_conclusao": null,
+      "instituicao": "Universidade Federal de Pernambuco",
+      "fonte": "lattes-2026-12-28"
+    },
+    {
+      "nome": "Júlia Araújo Muniz de Almeida",
+      "orientador": "elvis-joacir-de-franca",
+      "nivel": "iniciacao-cientifica",
+      "situacao": "em-andamento",
+      "titulo": "Avaliação da qualidade da imagem do microPET com o fantoma NEMA-NU 4-2008 para posteriores estudos pré clínicos no laboratório de imageamento do CRCN-NE/CNEN",
+      "ano_inicio": 2026,
+      "ano_conclusao": null,
+      "instituicao": "Universidade Federal de Pernambuco",
+      "fonte": "lattes-2026-12-28"
+    },
+    {
+      "nome": "Jackeline Clemente Gomes",
+      "orientador": "elvis-joacir-de-franca",
+      "nivel": "iniciacao-cientifica",
+      "situacao": "em-andamento",
+      "titulo": "Efeitos cognitivos e comportamentais de camundongos C57BL/6 decorrente da exposição crônica a cloreto de Alumínio",
+      "ano_inicio": 2026,
+      "ano_conclusao": null,
+      "instituicao": "Universidade de Pernambuco",
+      "fonte": "lattes-2026-12-28"
     },
     {
       "nome": "Jackson de Araujo Knust",
